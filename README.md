@@ -248,6 +248,7 @@ An open protocol that enables seamless connection between AI models and external
 | [fetch-mcp](https://github.com/zcaceres/fetch-mcp) | HTTP fetching | ![Stars](https://img.shields.io/github/stars/zcaceres/fetch-mcp) |
 | [mcp-graphql](https://github.com/blurrah/mcp-graphql) | GraphQL API integration | ![Stars](https://img.shields.io/github/stars/blurrah/mcp-graphql) |
 | [mcpadapt](https://github.com/grll/mcpadapt) | Connect 650+ MCP servers to any framework | ![Stars](https://img.shields.io/github/stars/grll/mcpadapt) |
+| [P-999K](https://github.com/lazy9sascha/p-999k) | Local Rust and SQLite MCP mailbox hub for async agent-to-agent replies | ![Stars](https://img.shields.io/github/stars/lazy9sascha/p-999k) |
 
 #### Specialized Servers
 
