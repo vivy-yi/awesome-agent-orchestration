@@ -399,6 +399,7 @@ Multiple agents discuss and debate to reach consensus on decisions.
 | [AgentBench](https://github.com/AgentBench/AgentBench) | Evaluates agents across diverse environments |
 | [swarms-evals](https://github.com/The-Swarm-Corporation/swarms-evals) | Evaluation framework for swarm systems |
 | [RAGAS](https://github.com/explodinggradients/ragas) | Evaluation framework for RAG systems |
+| [PACE (pace-eval)](https://github.com/mahmoudsajjadi/pace) | Parity-Aware Compute Evaluation framework, CLI, and browser Studio for resource-matched multi-agent vs. single-agent LLM evaluation ([arXiv:2611.17610](https://arxiv.org/abs/2611.17610)) |
 
 ---
 
