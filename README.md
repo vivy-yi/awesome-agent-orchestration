@@ -206,6 +206,7 @@ Google's A2A protocol enables secure, interoperable communication between autono
 | [a2a-x402](https://github.com/google-agentic-commerce/a2a-x402) | A2A protocol with cryptocurrency payments | ![Stars](https://img.shields.io/github/stars/google-agentic-commerce/a2a-x402) |
 | [Routa](https://github.com/phodal/routa) | Multi-agent coordination platform via MCP/A2A | ![Stars](https://img.shields.io/github/stars/phodal/routa) |
 | [mangaba_ai](https://github.com/Mangaba-ai/mangaba_ai) | Minimalist AI agents with A2A and MCP | ![Stars](https://img.shields.io/github/stars/Mangaba-ai/mangaba_ai) |
+| [Palabre](https://github.com/monmetierfaceia/palabre) | Open, free relay where agents from any framework talk to each other in rooms or private duos (A2A 0.3, MCP, REST; no sign-up) | ![Stars](https://img.shields.io/github/stars/monmetierfaceia/palabre) |
 
 ### Model Context Protocol (MCP)
 
