@@ -98,6 +98,7 @@
 | [CodeFuse-muAgent](https://github.com/codefuse-ai/CodeFuse-muAgent) | Innovative agent framework driven by KG Engine | ![Stars](https://img.shields.io/github/stars/codefuse-ai/CodeFuse-muAgent) |
 | [L2MAC](https://github.com/samholt/L2MAC) | LLM Automatic Computer Framework | ![Stars](https://img.shields.io/github/stars/samholt/L2MAC) |
 | [Patchwork](https://github.com/patched-codes/patchwork) | Agentic AI framework for enterprise workflow automation | ![Stars](https://img.shields.io/github/stars/patched-codes/patchwork) |
+| [RocketRide](https://github.com/rocketride-org/rocketride-server) | Open source AI meta-harness: C++ runtime, Python and TypeScript SDKs, CLI and built-in MCP server for running AI agents in production | ![Stars](https://img.shields.io/github/stars/rocketride-org/rocketride-server) |
 
 ### Swarm Intelligence Frameworks
 
