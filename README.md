@@ -119,6 +119,7 @@
 | [LangChain](https://github.com/langchain-ai/langchain) | Modular framework for LLM application chaining | ![Stars](https://img.shields.io/github/stars/langchain-ai/langchain) |
 | [LlamaIndex](https://github.com/jerryjliu/llama_index) | Data-centric agent framework for RAG | ![Stars](https://img.shields.io/github/stars/jerryjliu/llama_index) |
 | [Semantic Kernel](https://github.com/microsoft/semantic-kernel) | Microsoft orchestration SDK for .NET/Python | ![Stars](https://img.shields.io/github/stars/microsoft/semantic-kernel) |
+| [Canopy](https://github.com/UniverLab/harness-canopy) | DAG workflows for coding-agent CLIs (Claude Code, Codex, OpenCode, Gemini) with deterministic gates, crews, scheduling and shared memory over MCP | ![Stars](https://img.shields.io/github/stars/UniverLab/harness-canopy) |
 
 ### Lightweight & Specialized Agents
 
