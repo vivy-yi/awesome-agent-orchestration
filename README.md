@@ -352,6 +352,7 @@ Multiple agents discuss and debate to reach consensus on decisions.
 |-------|-------------|------|
 | [Generative Agents](https://arxiv.org/abs/2304.03442) | Interactive agents simulating humans in virtual worlds | 2023 |
 | [Survey on Memory Mechanisms of LLM Agents](https://arxiv.org/abs/2402.13736) | Overview of memory architectures and retrieval | 2024 |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - |
 
 ### Evaluation
 
